@@ -1,0 +1,4 @@
+/lichess
+*.pgm
+.lichess-token
+lichess-token
