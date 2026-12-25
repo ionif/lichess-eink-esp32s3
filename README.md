@@ -27,9 +27,10 @@ rather than grey. It looks fine, and moves show up fast.
 
 ## What it runs on
 
-Right now it runs on the PaperS3 under Linux. Yes, Linux on an ESP32-S3: it's a port based on
-[Linux-on-ESP32-S3](https://github.com/svermigo/Linux-on-esp32-S3), with a display and touch engine I
-added for the PaperS3 (that part isn't public yet). On that system this is an ordinary Linux program.
+Right now it runs on the PaperS3 under Linux. Yes, Linux on an ESP32-S3: my
+[Linux on the M5Stack PaperS3](https://github.com/ionif/Linux-on-esp32-S3) port, based on
+[svermigo's Linux-on-ESP32-S3](https://github.com/svermigo/Linux-on-esp32-S3), with a display and
+touch engine I added for the PaperS3. On that system this is an ordinary Linux program.
 It uses libcurl for HTTPS and draws to the panel through `/dev/epd`.
 
 I'd like it to run on other e-ink screens too, so the hardware parts are kept small and separate. The
@@ -68,7 +69,8 @@ LICHESS_TOKEN=your-token ./lichess
 There's no window: each screen is saved to `lichess.pgm`, which you can open in an image viewer. To
 tap, type `tap X Y` and press Enter.
 
-For the PaperS3, cross-compile with the Buildroot toolchain from the Linux port. Its sysroot already
+For the PaperS3, cross-compile with the Buildroot toolchain from the
+[Linux port](https://github.com/ionif/Linux-on-esp32-S3). Its sysroot already
 has libcurl and mbedTLS.
 
 ```sh
